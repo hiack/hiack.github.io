@@ -1,51 +1,34 @@
-# Hia · 个人主页
+# Hia · 你一笔，它一笔
 
-2026-10-22：个人品牌 Hia、主产品练刻；饮食助手属于练刻延伸体验，江小满放在其他探索，旧本机快速记组放入更多工具。两个训练入口不再按互斥功能介绍。
+## 项目简介
 
-2026-10-22：江小满入口统一到自有网站的原生对话，不再跳转外部平台。
+[Hia 的个人网站](https://tangzhaochu.com/)是一张互动的画纸。留下一条线，小兽会用红铅笔把它接成一只小鸟。
 
-`tangzhaochu.com` 的静态作品入口。内容与当前训练项目同步，采用训练网站的暗底、灰绿色强调、细边框和卡片样式。
+## 快速开始
 
-## 内容与入口
+打开主页，在黄纸上拖动或点一下。也可以按 Tab 选择画纸，方向键选笔迹，回车起笔。右上角的问号可以查看玩法。
 
-| 入口 | 地址 | 用途 |
-| --- | --- | --- |
-| 练刻 | https://lianke.tangzhaochu.com/ | 开始、继续训练，本机离线记录；登录后云同步 |
-| 练刻 · 计划与复盘 | https://training.tangzhaochu.com/my-training | 安排计划、共同训练、查看记录与复盘 |
-| AI 饮食助手 | https://training.tangzhaochu.com/nutrition | 仅供虚构案例体验的饮食搭配原型 |
-| 江小满 | https://home.tangzhaochu.com/contact#conversation | 当前公开的角色对话入口 |
-| 本机快速记组 | https://home.tangzhaochu.com/workout?template=free | 免注册的独立记组工具，不参与云同步 |
-| 数据与 AI 对话说明 | https://training.tangzhaochu.com/data-info | 统一说明本机记录、同步、公开 AI 对话与反馈渠道 |
+## 功能列表
 
-练刻提供两种使用界面，计划、记录与回顾属于同一个产品。需要主动启用同步、同一账号接入同一份资料后才同步训练、计划与共享模板；体重、三餐等资料目前不自动同步。本机快速记组的记录独立保存在当前浏览器。AI 不自动读取训练数据，公开对话不继承网站登录身份。
+- 合画后可以再飞一次、撤回小兽的一笔或重画。支持暂停和系统的减少动态偏好。
+- [Coding 作品](https://tangzhaochu.com/#coding)收录练刻、江湖随机录、江小满、Memphis × Pop Art 3D、极光雪谷与圣诞明信片。点击封面或「体验原作」进入原站。关闭 JavaScript 时仍可使用六个作品链接。
+- [AI 手记与实验](https://tangzhaochu.com/#ai)提供日落情境、条件切换和[情境手记](https://tangzhaochu.com/#reading)。情境在浏览器内模拟，不调用模型，不访问日历，不上传或保存选择。
 
-不公开训练项目源码，不写未核实的履历、指标或评价。反馈邮箱 `hiack842@gmail.com` 由站点所有者明确授权公开。不要把内部待办、验收材料或凭据放到页面上。
+## 配置说明
 
-## 文件与样式
+GitHub Pages 从 `main` 分支根目录发布。主域名为 `https://tangzhaochu.com/`。首页不加载第三方脚本、远程字体或统计服务。各作品在各自的地址运行，登录、存储及服务按原作处理。
 
-- `index.html`：首屏、练刻主产品区、其他探索、更多工具、使用说明、关于与页脚。
-- `styles.css`：集中定义配色、响应式布局、焦点与减少动态效果。背景 `#080a09`，卡片 `#111512`，强调色 `#8fae83`，与训练网站一致。
-- `script.js`：渐进增强，仅更新年份与滚动后的顶栏阴影；JavaScript 关闭时所有内容和链接仍可使用。
-- `favicon.svg`：同步灰绿色站标。
-- `404.html`：同风格的错误页，支持回到首页与作品区。
-- `CNAME`：既有自定义域名绑定，保持 `tangzhaochu.com`。
+## 项目结构
 
-纯 HTML/CSS/JavaScript，无构建步骤与运行依赖，不加载远程图片、字体、统计或嵌入聊天。本页仅链接到对应站点；访问这些站点后的数据处理见统一说明。所有新标签页链接使用 `noopener noreferrer`。
+- `index.html` 包含主站及 AI 入口、页面样式、互动脚本和绘制素材。
+- `christmas.html` 与 `images/` 保留原有明信片和图片地址。
+- `404.html`、`styles.css`、`script.js`、`favicon.svg` 和 `CNAME` 继续服务现有站点。
+- 旧链接 `#projects`、`#explore`、`#studio` 可直达作品区，`#notes` 可查看使用与数据说明。
 
-使用系统字体回退，不下载训练网站的字体包。练刻产品区在手机为单列、宽屏为介绍与训练示意两栏；内容自然滚动，避免增加作品后强行压进一屏。旧 `#projects` / `#notes` 锚点保留，并为固定顶栏预留位置。
+## 测试
 
-## 本地查看与验收
+在本地静态服务器打开根目录，检查开场、合画、撤回、六件作品的封面和去向、AI 情境及返回。复测键盘、触控、减少动态、关闭 JavaScript 和旧链接。发布后对照 Pages 构建提交与正式首页，并复查 [圣诞明信片](https://tangzhaochu.com/christmas)。
 
-```sh
-python -m http.server 8080
-```
+## 变更日志
 
-访问 `http://localhost:8080/`。检查宽屏、窄屏和关闭 JavaScript：作品入口目标正确、无横向溢出、锚点标题没有被顶栏遮挡、键盘焦点可见；另打开 `/404.html` 检查返回路径。真实触屏手机仍需单独验收，浏览器尺寸模拟不等同于真机。
-
-## 发布与域名
-
-发布仓库为 `hiack/hiack.github.io`，GitHub Pages 从 `main` 的根目录发布。推送前完成页面验收，推送后核对 Pages 构建状态、正式页面与静态资源内容。
-
-2026-10-22 核实：HTTP 可访问，主域名证书仍停留在 `authorization_created`，HTTPS 请求因域名不匹配而失败，未强制 HTTPS。此次内容更新不变更 DNS 或域名绑定。页面 canonical/分享 URL 使用已验证可用的 HTTP；证书恢复后再统一更新为 HTTPS。所有训练、AI 和数据说明入口本身均使用 HTTPS。
-
-旧 `/jiang-xiaoman-web/` 项目站点保持独立，此次未改动其源代码或部署。首页改用已验证的公开对话入口，避免把旧 Demo 当作当前聊天服务。
+- 2026 年 12 月 28 日更新 Hia 互动首页、Coding 作品与 AI 情境入口。查看[发布历史](https://github.com/hiack/hiack.github.io/commits/main/)。
